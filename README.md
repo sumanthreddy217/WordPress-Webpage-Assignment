@@ -68,5 +68,5 @@ src/
 
 ## Live Demo
 
-(word-press-webpage-assignment.vercel.app)
+word-press-webpage-assignment.vercel.app
 
