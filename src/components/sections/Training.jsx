@@ -36,7 +36,7 @@ const Training = () => {
             <div className="grid sm:grid-cols-2 gap-4 mb-8">
               {features.map((feature) => (
                 <div key={feature} className="flex items-center gap-3">
-                  <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-blue-600 shrink-0" />
                   <span className="text-sm text-gray-700">{feature}</span>
                 </div>
               ))}
@@ -50,10 +50,10 @@ const Training = () => {
 
           {/* RIGHT VISUAL PANEL */}
           <div className="relative">
-            <div className="aspect-[4/3] max-w-lg mx-auto relative">
+            <div className="aspect-4/3 max-w-lg mx-auto relative">
 
               {/* Decorative Background Layer */}
-              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-blue-500/20 to-blue-500/5 rotate-3 scale-105"></div>
+              <div className="absolute inset-0 rounded-3xl bg-linear-to-br from-blue-500/20 to-blue-500/5 rotate-3 scale-105"></div>
 
               {/* Main Image Wrapper */}
               <div className="absolute inset-0 rounded-3xl overflow-hidden shadow-xl">
@@ -64,7 +64,7 @@ const Training = () => {
                 />
 
                 {/* Dark Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-linear-to-t from-gray-900/60 to-transparent"></div>
               </div>
 
               {/* STATS OVERLAY */}

@@ -11,7 +11,7 @@ export default function Home() {
           alt="Drone flying at sunset"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0A1220]/95 via-[#0A1220]/75 to-[#0A1220]/40" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#0A1220]/95 via-[#0A1220]/75 to-[#0A1220]/40" />
       </div>
 
       {/* Content */}
@@ -28,7 +28,7 @@ export default function Home() {
           {/* Headline */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold text-white leading-tight mb-6 animate-fade-up animation-delay-200">
             The Sky Is Not <br />
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-600">
+            <span className="bg-clip-text text-transparent bg-linear-to-r from-blue-400 to-blue-600">
               The Limit.
             </span>
           </h1>
